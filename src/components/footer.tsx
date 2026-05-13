@@ -1,5 +1,6 @@
 // import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 import logoTorsiFooter from "@/images/logotorsi-footer.svg";
 
 export default function Footer() {
@@ -26,19 +27,19 @@ export default function Footer() {
             <h6 className="text-lg font-semibold mb-4 text-accent">Services</h6>
             <ul className="space-y-2">
               <li>
-                <a href="/services#charging" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/services#charging" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   Charging Station
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/services#conversion" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/services#conversion" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   ICE to EV Conversion
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/services#stroom" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/services#stroom" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   STROOM! Electric Vehicle
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -48,19 +49,19 @@ export default function Footer() {
             <h6 className="text-lg font-semibold mb-4 text-accent">Company</h6>
             <ul className="space-y-2">
               <li>
-                <a href="/about" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/about" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   About
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/partnership" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/partnership" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   Partners
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="/contact" className="text-neutral-light hover:text-accent transition-colors text-sm">
+                <Link href="/contact" className="text-neutral-light hover:text-accent transition-colors text-sm">
                   Contact
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

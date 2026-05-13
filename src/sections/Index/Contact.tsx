@@ -1,7 +1,4 @@
 // import React, { useEffect } from "react";
-import Image from "next/image";
-import left from "@/images/left-1.svg";
-import right from "@/images/right-1.svg";
 import Script from "next/script";
 import Link from "next/link";
 
@@ -17,7 +14,7 @@ export default function Contact() {
           </h1>
           <div className="w-16 h-1 bg-accent mx-auto mb-6" />
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Have questions? We'd love to hear from you. Reach out to us using any of the methods below.
+            Have questions? We&apos;d love to hear from you. Reach out to us using any of the methods below.
           </p>
         </div>
 

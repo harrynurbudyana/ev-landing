@@ -5,7 +5,6 @@ import strItem1 from "@/images/str-items1.png";
 import strItem2 from "@/images/str-items2.png";
 import strItem3 from "@/images/str-items3.png";
 import strItem4 from "@/images/str-items4.png";
-import bglayer from "@/images/bg-layer.png";
 import volta from "@/images/volta-1.png";
 
 interface StroomProps {

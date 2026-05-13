@@ -8,7 +8,7 @@ import Link from 'next/link'
 
 export default function Navbar() {
   const router = useRouter();
-  const isActive = (path: any) =>
+  const isActive = (path: string) =>
     router.pathname === path
       ? "font-semibold text-accent text-[15px]"
       : "hover:text-accent hover:bg-transparent active:bg-transparent !bg-transparent text-[15px] transition-colors";

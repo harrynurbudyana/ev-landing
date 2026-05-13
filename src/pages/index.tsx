@@ -8,7 +8,7 @@ import Contact from "@/sections/Index/Contact";
 
 declare global {
   interface Window {
-    AOS: any;
+    AOS: typeof import("aos") | undefined;
   }
 }
 

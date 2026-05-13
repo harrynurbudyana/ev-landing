@@ -1,5 +1,4 @@
 import Image from "next/image";
-import konversi from "@/images/konversi.png";
 import React, { useEffect } from "react";
 import Script from "next/script";
 import Link from "next/link";
@@ -8,8 +7,6 @@ import volta from "@/images/volta-light.png";
 import dms from "@/images/dms.png";
 import telyu from "@/images/telyu.png";
 import abe from "@/images/ABELogoWebsiteTransparent.png";
-import left from "@/images/left-1.svg";
-import right from "@/images/right-1.svg";
 
 export default function Description() {
   useEffect(() => {

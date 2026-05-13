@@ -5,8 +5,6 @@ import volta from "@/images/volta-light.png";
 import dms from "@/images/dms.png";
 import telyu from "@/images/telyu.png";
 import abe from "@/images/ABELogoWebsiteTransparent.png";
-import left from "@/images/left-1.svg";
-import right from "@/images/right-1.svg";
 import Script from "next/script";
 
 export default function Partner() {

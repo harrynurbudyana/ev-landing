@@ -49,7 +49,7 @@ export default function Description() {
                 Rights registration. <br /> <br />
                 Torsi EV aims to enhance the performance of Telkom University by
                 developing innovative products that contribute practically and
-                academically and are aligned with the institution's areas of
+                academically and are aligned with the institution&apos;s areas of
                 expertise.
               </p>
             </div>
