@@ -13,143 +13,120 @@ export default function Services() {
     <>
       <Script src="https://unpkg.com/aos@2.3.1/dist/aos.js" />
 
-      <div className="container mx-auto max-w-screen-xl my-auto px-4 md:mt-0">
-        <div
-          className="mt-5 flex flex-row gap-10 justify-center mb-5 items-center"
-          data-aos="zoom-in"
-        >
-          <Image className="h-2 md:h-10 mt-5" src={left} alt="line-left" />
-          <h1 className="text-3xl lg:text-4xl mt-5 font-bold text-sky-500 text-center">
-            Services
+      <div className="container mx-auto max-w-screen-xl px-4 py-16 md:py-20">
+        <div className="text-center mb-12" data-aos="fade-up">
+          <h1 className="text-4xl lg:text-5xl font-bold text-primary mb-2">
+            Our Services
           </h1>
-          <Image className="h-2 md:h-10 mt-5" src={right} alt="line-right" />
+          <div className="w-16 h-1 bg-accent mx-auto mb-6" />
+          <p className="text-lg text-gray-600 max-w-2xl mx-auto">
+            Pioneering sustainable mobility through innovative EV solutions
+          </p>
         </div>
 
-        <div className="flex flex-col lg:flex-row gap-9 place-items-center mt-12">
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 mt-12">
           <div
-            className="card bg-white w-full shadow-md text-black hover:shadow-xl"
-            data-aos="fade-down"
+            className="bg-white rounded-xl border border-neutral-border overflow-hidden hover:shadow-xl transition-all duration-300"
+            data-aos="fade-up"
             data-aos-duration="400"
           >
-            <figure className="px-5 pt-5">
-              <Image className="rounded" src={charging} alt="charging" />
-            </figure>
-            <div className="card-body">
-              <h2 className="card-title">Charging Station</h2>
-              <p className="text-justify line-clamp-4">
-                <span className="font-bold">EV Charging Station</span> is a
-                project funded by Kedaireka. The project includes 11kW and 22kW
-                type-2 charging stations. The later charging station is operated
-                in Telkom University Landmark Tower and is available to the
-                public. The project also set a milestone for charging station
-                application and integrated payment gateway research.
+            <div className="h-48 overflow-hidden bg-gray-100">
+              <Image className="w-full h-full object-cover" src={charging} alt="charging" />
+            </div>
+            <div className="p-6">
+              <h2 className="text-xl font-bold text-primary mb-3">Charging Station</h2>
+              <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                <span className="font-semibold text-primary">EV Charging Station</span> project with 11kW and 22kW type-2 charging stations. Operated in Telkom University Landmark Tower and available to the public.
               </p>
-              <div className="card-actions justify-end">
-                <Link href="/services#charging">
-                  <button className="group btn btn-sm w-32 h-10 bg-white border-sky-500 text-sky-500 hover:bg-sky-500 hover:border-none hover:text-white">
-                    See More
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      strokeWidth="1.5"
-                      stroke="currentColor"
-                      className="size-6"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
-                      />
-                    </svg>
-                  </button>
-                </Link>
-              </div>
+              <Link href="/services#charging">
+                <button className="w-full btn btn-sm bg-accent hover:bg-accent-dark border-none text-white rounded-lg transition-all">
+                  Learn More
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="1.5"
+                    stroke="currentColor"
+                    className="size-4"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+                    />
+                  </svg>
+                </button>
+              </Link>
             </div>
           </div>
 
           <div
-            className="card bg-white w-full shadow-md text-black hover:shadow-xl"
-            data-aos="fade-down"
-            data-aos-duration="1000"
+            className="bg-white rounded-xl border border-neutral-border overflow-hidden hover:shadow-xl transition-all duration-300"
+            data-aos="fade-up"
+            data-aos-duration="600"
           >
-            <figure className="px-5 pt-5">
-              <Image className="rounded" src={ice} alt="ice" />
-            </figure>
-            <div className="card-body">
-              <h2 className="card-title">ICE to EV Conversion</h2>
-              <p className="text-justify line-clamp-4">
-                <span className="font-bold">CDC Conversion & Workshop</span> is
-                a conversion project funded by CDC Telkom. The project converted
-                five motorcycle based on Honda Vario. In this project, the swing
-                arm is redesigned and build from scratch. The battery
-                compartment is also moved below the baggage compartment for
-                better stability and accessibility. Controller and engine were
-                tuned up on dynotest for accuracy. The project also laid the
-                foundation of the TorsiEV conversion workshop.
+            <div className="h-48 overflow-hidden bg-gray-100">
+              <Image className="w-full h-full object-cover" src={ice} alt="ice" />
+            </div>
+            <div className="p-6">
+              <h2 className="text-xl font-bold text-primary mb-3">ICE to EV Conversion</h2>
+              <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                <span className="font-semibold text-primary">CDC Conversion & Workshop</span> converting five motorcycles based on Honda Vario with redesigned swing arms and optimized battery compartments.
               </p>
-              <div className="card-actions justify-end">
-                <Link href="/services#conversion">
-                  <button className="btn btn-sm w-32 h-10 bg-white border-sky-500 text-sky-500 hover:bg-sky-500 hover:border-none hover:text-white">
-                    See More
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      strokeWidth="1.5"
-                      stroke="currentColor"
-                      className="size-6"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
-                      />
-                    </svg>
-                  </button>
-                </Link>
-              </div>
+              <Link href="/services#conversion">
+                <button className="w-full btn btn-sm bg-accent hover:bg-accent-dark border-none text-white rounded-lg transition-all">
+                  Learn More
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="1.5"
+                    stroke="currentColor"
+                    className="size-4"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+                    />
+                  </svg>
+                </button>
+              </Link>
             </div>
           </div>
+
           <div
-            className="card bg-white w-full shadow-md text-black hover:shadow-xl"
-            data-aos="fade-down"
-            data-aos-duration="1600"
+            className="bg-white rounded-xl border border-neutral-border overflow-hidden hover:shadow-xl transition-all duration-300"
+            data-aos="fade-up"
+            data-aos-duration="800"
           >
-            <figure className="px-5 pt-5">
-              <Image className="rounded" src={stroom} alt="ice" />
-            </figure>
-            <div className="card-body">
-              <h2 className="card-title">STROOM! - Electric Vehicle</h2>
-              <p className="text-justify line-clamp-4">
-                <span className="font-bold">Stroom</span> is our first project
-                on an electric motorcycle. Stroom is based on Volta electric
-                motorcyle, and given upgraded bodywork. The project was led by
-                our team from the Faculty of Creative Industry in collaboration
-                with the Faculty of Applied Science. The project also upgrade
-                the instrument cluster and battery compartment.
+            <div className="h-48 overflow-hidden bg-gray-100">
+              <Image className="w-full h-full object-cover" src={stroom} alt="stroom" />
+            </div>
+            <div className="p-6">
+              <h2 className="text-xl font-bold text-primary mb-3">STROOM! Electric Vehicle</h2>
+              <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                <span className="font-semibold text-primary">Stroom</span> is our first electric motorcycle project based on Volta with upgraded bodywork and enhanced instrument cluster.
               </p>
-              <div className="card-actions justify-end">
-                <Link href="/services#stroom">
-                  <button className="group btn btn-sm w-32 h-10 bg-white border-sky-500 text-sky-500 hover:bg-sky-500 hover:border-none hover:text-white">
-                    See More
-                    <svg
-                      xmlns="http://www.w3.org/2000/svg"
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      strokeWidth="1.5"
-                      stroke="currentColor"
-                      className="size-6"
-                    >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
-                      />
-                    </svg>
-                  </button>
-                </Link>
-              </div>
+              <Link href="/services#stroom">
+                <button className="w-full btn btn-sm bg-accent hover:bg-accent-dark border-none text-white rounded-lg transition-all">
+                  Learn More
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                    strokeWidth="1.5"
+                    stroke="currentColor"
+                    className="size-4"
+                  >
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3"
+                    />
+                  </svg>
+                </button>
+              </Link>
             </div>
           </div>
         </div>
